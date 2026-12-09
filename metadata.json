@@ -1,0 +1,6 @@
+{
+  "name": "GreenSteps Motion Studio",
+  "description": "فيديو موشن جرافيك مدته 15 ثانية يوضح فكرة مشروع GreenSteps لتحويل خطوات زوار المدينة المنورة إلى طاقة نظيفة وتجربة تفاعلية، بدون موسيقى وبدون ظهور أوجه أشخاص.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

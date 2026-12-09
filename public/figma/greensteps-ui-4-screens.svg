@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="964" viewBox="0 0 1800 964">
+  <rect x="0" y="0" width="1800" height="964" fill="#E8ECEA"/>
+  <text x="1752" y="44" text-anchor="end" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="22" font-weight="700" fill="#0E3B33">GreenSteps Mobile UI Kit — 4 Screens (390×844)</text>
+
+  <!-- Screen 1: Home -->
+  <g transform="translate(48, 76)">
+    <rect x="0" y="0" width="390" height="844" rx="40" fill="#F6F5F1"/>
+    <rect x="0" y="0" width="390" height="104" fill="#0E3B33"/>
+    <text x="358" y="54" text-anchor="end" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">لوحة الأثر الفوري</text>
+    <text x="358" y="80" text-anchor="end" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="12" fill="#A7F3D0">جادة قباء · القطاع التجريبي</text>
+    <text x="32" y="54" text-anchor="start" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#4ADE80">GreenSteps</text>
+    <rect x="24" y="124" width="342" height="148" rx="20" fill="#FFFFFF" stroke="#DCE4E0" stroke-width="1"/>
+    <text x="342" y="156" text-anchor="end" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="13" fill="#51635E">خطوات اليوم</text>
+    <text x="342" y="204" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="40" font-weight="700" fill="#0E3B33">8,420</text>
+    <line x1="48" y1="222" x2="342" y2="222" stroke="#EAEFEA" stroke-width="1"/>
+    <text x="342" y="248" text-anchor="end" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="13" fill="#51635E">الطاقة النظيفة المولّدة</text>
+    <text x="48" y="248" text-anchor="start" font-family="IBM Plex Mono, monospace" font-size="16" font-weight="700" fill="#16A34A">36 Wh</text>
+    <rect x="24" y="288" width="342" height="190" rx="20" fill="#FFFFFF" stroke="#DCE4E0" stroke-width="1"/>
+    <text x="342" y="320" text-anchor="end" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="14" font-weight="600" fill="#14201D">نشاط توليد الطاقة الأسبوعي</text>
+    <rect x="52" y="392" width="36" height="60" rx="6" fill="#86EFAC"/>
+    <rect x="108" y="370" width="36" height="82" rx="6" fill="#4ADE80"/>
+    <rect x="164" y="352" width="36" height="100" rx="6" fill="#4ADE80"/>
+    <rect x="220" y="366" width="36" height="86" rx="6" fill="#4ADE80"/>
+    <rect x="276" y="338" width="36" height="114" rx="6" fill="#16A34A"/>
+    <rect x="24" y="494" width="342" height="132" rx="20" fill="#EBF2EF" stroke="#B6D1C6" stroke-width="1"/>
+    <text x="342" y="528" text-anchor="end" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="13" fill="#0E3B33">النقاط الخضراء المكتسبة</text>
+    <text x="342" y="572" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="34" font-weight="700" fill="#0E3B33">+240</text>
+    <text x="48" y="570" text-anchor="start" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="12" fill="#16A34A">سلوك صديق للبيئة</text>
+    <rect x="24" y="646" width="342" height="52" rx="14" fill="#0E3B33"/>
+    <text x="195" y="677" text-anchor="middle" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF">استبدل نقاطك بمزايا</text>
+    <rect x="0" y="760" width="390" height="84" fill="#FFFFFF"/>
+    <line x1="0" y1="760" x2="390" y2="760" stroke="#DCE4E0" stroke-width="1"/>
+    <circle cx="341" cy="788" r="8" fill="#0E3B33"/>
+    <text x="341" y="814" text-anchor="middle" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="11" font-weight="700" fill="#0E3B33">الرئيسية</text>
+    <circle cx="244" cy="788" r="8" fill="#CBD5D1"/>
+    <text x="244" y="814" text-anchor="middle" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="11" font-weight="500" fill="#51635E">المسار</text>
+    <circle cx="146" cy="788" r="8" fill="#CBD5D1"/>
+    <text x="146" y="814" text-anchor="middle" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="11" font-weight="500" fill="#51635E">المكافآت</text>
+    <circle cx="49" cy="788" r="8" fill="#CBD5D1"/>
+    <text x="49" y="814" text-anchor="middle" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="11" font-weight="500" fill="#51635E">البلاطة</text>
+  </g>
+
+  <!-- Screen 2: Map & Landmarks -->
+  <g transform="translate(486, 76)">
+    <rect x="0" y="0" width="390" height="844" rx="40" fill="#F6F5F1"/>
+    <rect x="0" y="0" width="390" height="104" fill="#0E3B33"/>
+    <text x="358" y="54" text-anchor="end" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">مسارات المدينة الذكية</text>
+    <text x="358" y="80" text-anchor="end" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="12" fill="#A7F3D0">جادة قباء · المسجد النبوي · جبل أحد</text>
+    <text x="32" y="54" text-anchor="start" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#4ADE80">GreenSteps</text>
+    <rect x="24" y="124" width="342" height="220" rx="20" fill="#0D2621"/>
+    <polygon points="155,154 235,154 310,324 80,324" fill="#163E35"/>
+    <rect x="170" y="182" width="50" height="16" rx="4" fill="#4ADE80"/>
+    <rect x="155" y="216" width="80" height="18" rx="4" fill="#22C55E"/>
+    <rect x="140" y="254" width="110" height="20" rx="4" fill="#4ADE80"/>
+    <circle cx="88" cy="212" r="18" fill="#16A34A"/>
+    <circle cx="302" cy="212" r="18" fill="#16A34A"/>
+    <text x="195" y="310" text-anchor="middle" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="12" fill="#A7F3D0">جادة قباء · 3 محطات قياس تفاعلية</text>
+    <rect x="24" y="362" width="163" height="96" rx="16" fill="#FFFFFF" stroke="#DCE4E0" stroke-width="1"/>
+    <text x="167" y="394" text-anchor="end" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="12" fill="#51635E">امتصاص الكربون</text>
+    <text x="167" y="432" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="22" font-weight="700" fill="#0E3B33">1.8 kg</text>
+    <rect x="203" y="362" width="163" height="96" rx="16" fill="#FFFFFF" stroke="#DCE4E0" stroke-width="1"/>
+    <text x="346" y="394" text-anchor="end" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="12" fill="#51635E">تلطيف الأجواء</text>
+    <text x="346" y="432" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="22" font-weight="700" fill="#16A34A">-1.4 °C</text>
+    <rect x="24" y="476" width="342" height="72" rx="16" fill="#FFFFFF" stroke="#DCE4E0" stroke-width="1"/>
+    <text x="342" y="506" text-anchor="end" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="14" font-weight="600" fill="#14201D">جادة قباء (نشط)</text>
+    <text x="342" y="530" text-anchor="end" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="12" fill="#51635E">200 م قطاع تجريبي · إنارة LED متصلة بالخطوات</text>
+    <rect x="24" y="564" width="342" height="72" rx="16" fill="#FFFFFF" stroke="#DCE4E0" stroke-width="1"/>
+    <text x="342" y="594" text-anchor="end" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="14" font-weight="600" fill="#14201D">محيط المسجد النبوي</text>
+    <text x="342" y="618" text-anchor="end" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="12" fill="#51635E">وحدات خضراء مدمجة لتنقية الهواء</text>
+    <rect x="0" y="760" width="390" height="84" fill="#FFFFFF"/>
+    <line x1="0" y1="760" x2="390" y2="760" stroke="#DCE4E0" stroke-width="1"/>
+    <circle cx="341" cy="788" r="8" fill="#CBD5D1"/>
+    <text x="341" y="814" text-anchor="middle" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="11" font-weight="500" fill="#51635E">الرئيسية</text>
+    <circle cx="244" cy="788" r="8" fill="#0E3B33"/>
+    <text x="244" y="814" text-anchor="middle" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="11" font-weight="700" fill="#0E3B33">المسار</text>
+    <circle cx="146" cy="788" r="8" fill="#CBD5D1"/>
+    <text x="146" y="814" text-anchor="middle" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="11" font-weight="500" fill="#51635E">المكافآت</text>
+    <circle cx="49" cy="788" r="8" fill="#CBD5D1"/>
+    <text x="49" y="814" text-anchor="middle" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="11" font-weight="500" fill="#51635E">البلاطة</text>
+  </g>
+
+  <!-- Screen 3: Rewards -->
+  <g transform="translate(924, 76)">
+    <rect x="0" y="0" width="390" height="844" rx="40" fill="#F6F5F1"/>
+    <rect x="0" y="0" width="390" height="104" fill="#0E3B33"/>
+    <text x="358" y="54" text-anchor="end" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">المزايا والمكافآت</text>
+    <text x="358" y="80" text-anchor="end" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="12" fill="#A7F3D0">استبدل نقاطك الخضراء لدى الشركاء</text>
+    <text x="32" y="54" text-anchor="start" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#4ADE80">GreenSteps</text>
+    <rect x="24" y="124" width="342" height="106" rx="20" fill="#0E3B33"/>
+    <text x="342" y="160" text-anchor="end" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="13" fill="#A7F3D0">رصيدك المتاح</text>
+    <text x="342" y="204" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="34" font-weight="700" fill="#FFFFFF">+240</text>
+    <text x="48" y="200" text-anchor="start" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="13" fill="#4ADE80">نقطة خضراء</text>
+    <rect x="24" y="250" width="342" height="96" rx="16" fill="#FFFFFF" stroke="#DCE4E0" stroke-width="1"/>
+    <text x="342" y="284" text-anchor="end" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="15" font-weight="600" fill="#14201D">خصم 15% ضيافة محلية</text>
+    <text x="342" y="308" text-anchor="end" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="12" fill="#51635E">محطة جادة قباء الأولى</text>
+    <rect x="40" y="278" width="84" height="38" rx="10" fill="#EBF2EF"/>
+    <text x="82" y="302" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="700" fill="#0E3B33">120 نقطة</text>
+    <rect x="24" y="362" width="342" height="96" rx="16" fill="#FFFFFF" stroke="#DCE4E0" stroke-width="1"/>
+    <text x="342" y="396" text-anchor="end" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="15" font-weight="600" fill="#14201D">عبوة مياه مبردة مجانية</text>
+    <text x="342" y="420" text-anchor="end" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="12" fill="#51635E">نقاط التبريد البيئية</text>
+    <rect x="40" y="390" width="84" height="38" rx="10" fill="#EBF2EF"/>
+    <text x="82" y="414" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="700" fill="#0E3B33">60 نقطة</text>
+    <rect x="24" y="474" width="342" height="96" rx="16" fill="#FFFFFF" stroke="#DCE4E0" stroke-width="1"/>
+    <text x="342" y="508" text-anchor="end" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="15" font-weight="600" fill="#14201D">رعاية شتلة خضراء باسمك</text>
+    <text x="342" y="532" text-anchor="end" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="12" fill="#51635E">الوحدات البيئية للممر</text>
+    <rect x="40" y="502" width="84" height="38" rx="10" fill="#EBF2EF"/>
+    <text x="82" y="526" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="700" fill="#0E3B33">240 نقطة</text>
+    <rect x="24" y="586" width="342" height="96" rx="16" fill="#FFFFFF" stroke="#DCE4E0" stroke-width="1"/>
+    <text x="342" y="620" text-anchor="end" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="15" font-weight="600" fill="#14201D">بطاقة جولة معالم قباء</text>
+    <text x="342" y="644" text-anchor="end" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="12" fill="#51635E">مسار السياحة المستدامة</text>
+    <rect x="40" y="614" width="84" height="38" rx="10" fill="#EBF2EF"/>
+    <text x="82" y="638" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="700" fill="#0E3B33">200 نقطة</text>
+    <rect x="0" y="760" width="390" height="84" fill="#FFFFFF"/>
+    <line x1="0" y1="760" x2="390" y2="760" stroke="#DCE4E0" stroke-width="1"/>
+    <circle cx="341" cy="788" r="8" fill="#CBD5D1"/>
+    <text x="341" y="814" text-anchor="middle" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="11" font-weight="500" fill="#51635E">الرئيسية</text>
+    <circle cx="244" cy="788" r="8" fill="#CBD5D1"/>
+    <text x="244" y="814" text-anchor="middle" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="11" font-weight="500" fill="#51635E">المسار</text>
+    <circle cx="146" cy="788" r="8" fill="#0E3B33"/>
+    <text x="146" y="814" text-anchor="middle" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="11" font-weight="700" fill="#0E3B33">المكافآت</text>
+    <circle cx="49" cy="788" r="8" fill="#CBD5D1"/>
+    <text x="49" y="814" text-anchor="middle" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="11" font-weight="500" fill="#51635E">البلاطة</text>
+  </g>
+
+  <!-- Screen 4: Smart Tile Architecture -->
+  <g transform="translate(1362, 76)">
+    <rect x="0" y="0" width="390" height="844" rx="40" fill="#F6F5F1"/>
+    <rect x="0" y="0" width="390" height="104" fill="#0E3B33"/>
+    <text x="358" y="54" text-anchor="end" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">تقنية البلاطة الذكية</text>
+    <text x="358" y="80" text-anchor="end" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="12" fill="#A7F3D0">ثلاث طبقات فوق الممر القائم</text>
+    <text x="32" y="54" text-anchor="start" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#4ADE80">GreenSteps</text>
+    <rect x="24" y="124" width="342" height="236" rx="20" fill="#0D2621"/>
+    <rect x="64" y="156" width="262" height="32" rx="6" fill="#D5CFC2"/>
+    <rect x="76" y="196" width="238" height="62" rx="6" fill="#153830"/>
+    <rect x="155" y="210" width="80" height="10" rx="3" fill="#4ADE80"/>
+    <rect x="155" y="228" width="80" height="10" rx="3" fill="#2DD4BF"/>
+    <rect x="76" y="266" width="238" height="58" rx="8" fill="#09211B"/>
+    <rect x="104" y="282" width="182" height="24" rx="5" fill="#16A34A"/>
+    <rect x="24" y="380" width="342" height="92" rx="16" fill="#FFFFFF" stroke="#DCE4E0" stroke-width="1"/>
+    <text x="342" y="414" text-anchor="end" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="15" font-weight="600" fill="#14201D">01. البلاطة السطحية</text>
+    <text x="342" y="442" text-anchor="end" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="12" fill="#51635E">طبقة مانعة للانزلاق تتحمل أحمال المشاة</text>
+    <rect x="24" y="486" width="342" height="92" rx="16" fill="#FFFFFF" stroke="#DCE4E0" stroke-width="1"/>
+    <text x="342" y="520" text-anchor="end" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="15" font-weight="600" fill="#14201D">02. الزنبرك والأقراص الكهرضغطية</text>
+    <text x="342" y="548" text-anchor="end" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="12" fill="#51635E">تحوّل الهبوط المليمتري للخطوة إلى كهرباء</text>
+    <rect x="24" y="592" width="342" height="92" rx="16" fill="#FFFFFF" stroke="#DCE4E0" stroke-width="1"/>
+    <text x="342" y="626" text-anchor="end" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="15" font-weight="600" fill="#14201D">03. التجميع والحماية</text>
+    <text x="342" y="654" text-anchor="end" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="12" fill="#51635E">وحدة محمية من الماء تغذي إنارة LED ليلاً</text>
+    <rect x="0" y="760" width="390" height="84" fill="#FFFFFF"/>
+    <line x1="0" y1="760" x2="390" y2="760" stroke="#DCE4E0" stroke-width="1"/>
+    <circle cx="341" cy="788" r="8" fill="#CBD5D1"/>
+    <text x="341" y="814" text-anchor="middle" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="11" font-weight="500" fill="#51635E">الرئيسية</text>
+    <circle cx="244" cy="788" r="8" fill="#CBD5D1"/>
+    <text x="244" y="814" text-anchor="middle" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="11" font-weight="500" fill="#51635E">المسار</text>
+    <circle cx="146" cy="788" r="8" fill="#CBD5D1"/>
+    <text x="146" y="814" text-anchor="middle" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="11" font-weight="500" fill="#51635E">المكافآت</text>
+    <circle cx="49" cy="788" r="8" fill="#0E3B33"/>
+    <text x="49" y="814" text-anchor="middle" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="11" font-weight="700" fill="#0E3B33">البلاطة</text>
+  </g>
+</svg>
